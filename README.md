@@ -129,8 +129,8 @@ Contributions are welcome! If you'd like to contribute:
 
 **Adarsh Paswan**
 
-- 🔗 GitHub: [@Adarsh130](https://github.com/Adarsh130)
-- 🔗 LinkedIn: [linkedin.com/in/adarsh130](https://www.linkedin.com/in/adarsh1306)
+- 🔗 GitHub: [@harsha Pandey](https://github.com/Harsha-pandey9)
+- 🔗 LinkedIn: [linkedin.com/in/adarsh130](https://www.linkedin.com/in/harsha-pandey-399025234)
 
 ---
 
@@ -142,4 +142,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📬 Contact
 
-If you have any questions or suggestions, feel free to open an issue or reach out on [LinkedIn](https://www.linkedin.com/in/adarsh1306).
+If you have any questions or suggestions, feel free to open an issue or reach out on [LinkedIn](https://www.linkedin.com/in/harsha-pandey-399025234).
