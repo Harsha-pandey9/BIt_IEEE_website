@@ -74,7 +74,7 @@ conference_website/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Adarsh130/Bit_IEEE_website.git
+git clone https://github.com/Harsha-pandey9/BIt_IEEE_website.git
 cd Bit_IEEE_website
 ```
 
@@ -130,7 +130,7 @@ Contributions are welcome! If you'd like to contribute:
 **Adarsh Paswan**
 
 - 🔗 GitHub: [@harsha Pandey](https://github.com/Harsha-pandey9)
-- 🔗 LinkedIn: [linkedin.com/in/adarsh130](https://www.linkedin.com/in/harsha-pandey-399025234)
+- 🔗 LinkedIn: [linkedin.com/in/Harsha Pandey](https://www.linkedin.com/in/harsha-pandey-399025234)
 
 ---
 
